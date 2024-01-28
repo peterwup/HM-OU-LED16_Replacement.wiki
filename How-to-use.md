@@ -40,7 +40,7 @@ I have created a helper named "dl_status_led_brightness" which can be used to se
 <img width="422" alt="image" src="https://github.com/peterwup/HM-OU-LED16_Replacement/assets/19516460/05b2f6ae-8226-4401-81ab-0ed787f8302c">
 
 
-"my_led_id" is the identifier 0..15 for the 16 LEDs which shall be addresses. In my case the one on the top left (debends on the wiering)
+"my_led_id" is the identifier 0..15 for the 16 LEDs which shall be addresses. In my case the one on the top left (depends on how you wire the LEDs)
 
 "binary_sensor.az_fenster_group" is used to group the windows in the room to one binary signal. If at least one window is open it returns "on", otherwise "off"
 
