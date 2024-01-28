@@ -36,7 +36,9 @@ max: 3
 ```
 
 I have created a helper named "dl_status_led_brightness" which can be used to select the brightness of the LEDs.
-<img width="434" alt="image" src="https://github.com/peterwup/HM-OU-LED16_Replacement/assets/19516460/85e25134-d7e5-4a5f-b043-ccc3a06980f2">
+<img width="434" alt="image" src="https://github.com/peterwup/HM-OU-LED16_Replacement/assets/19516460/85e25134-d7e5-4a5f-b043-ccc3a06980f2"> 
+<img width="422" alt="image" src="https://github.com/peterwup/HM-OU-LED16_Replacement/assets/19516460/05b2f6ae-8226-4401-81ab-0ed787f8302c">
+
 
 "my_led_id" is the identifier 0..15 for the 16 LEDs which shall be addresses. In my case the one on the top left (debends on the wiering)
 
