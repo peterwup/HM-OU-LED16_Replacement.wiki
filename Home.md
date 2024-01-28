@@ -16,4 +16,4 @@ The wiering is shown in this picture:
 * GPIO 13 for data connection
 * The 2. NeoPixel is connected 1:1 to the first one
 
- 
+ [How to use](https://github.com/peterwup/HM-OU-LED16_Replacement/wiki/How-to-use#simple-automation)
